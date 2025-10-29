@@ -1,0 +1,5 @@
+{
+  "name": "Smart Home Security Sandbox",
+  "description": "A dashboard that simulates a smart home network with a honeypot to attract and analyze malicious traffic, visualizing security events in real-time.",
+  "requestFramePermissions": []
+}
